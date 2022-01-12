@@ -1,0 +1,3 @@
+ABLY x 멋사 EXTERNSHIP 조주영
+
+2주차
