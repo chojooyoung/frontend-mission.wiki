@@ -11,4 +11,4 @@
 [3주차 Data Article](https://github.com/chojooyoung/frontend-mission/wiki/3%EC%A3%BC%EC%B0%A8#data-article)
 
 ### 4주차 Mission - api 연동 및 route처리
-[4주차 회고] (https://github.com/chojooyoung/frontend-mission/wiki/4%EC%A3%BC%EC%B0%A8)
+[4주차 회고](https://github.com/chojooyoung/frontend-mission/wiki/4%EC%A3%BC%EC%B0%A8)
